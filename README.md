@@ -1,4 +1,3 @@
-<div align="center">
 
 # Squarecipher
 
@@ -32,7 +31,10 @@ Most online generators break down on real-world puzzles—they limit you to a si
 - **Real engineering & math rigor** — True magic square generation for odd, doubly-even, and singly-even orders (`3×3`–`10×10`), shifted/stepped arithmetic progressions, symmetry transforms, deterministic seeding, and constraint-propagation solvability tuning.
 
 ---
-
+<img width="981" height="1061" alt="Screenshot 2026-12-18 at 10 30 14 AM" src="https://github.com/user-attachments/assets/39a90d4a-6c60-4fe1-8035-99155a8b8330" />
+<div align="center">
+---
+  
 ## Features at a Glance
 
 | Area | Capabilities |
