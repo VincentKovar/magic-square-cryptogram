@@ -1,0 +1,6 @@
+{
+  "name": "Squarecipher",
+  "description": "Create, solve, and export custom magic square cipher puzzles of any length, with interactive controls and printable PDF worksheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
